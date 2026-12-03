@@ -38,7 +38,7 @@
         "en": "A wallpaper background with translucent frosted glass panels, cards, code blocks and composer. Dark theme only.",
         "zh": "壁纸背景 + 半透明磨砂玻璃的侧栏、面板、卡片、代码块和输入框。仅深色主题生效。"
       },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWdzLWljb24tZ2xhc3MiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOGZiNmZmIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2M5YTRmZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWdzLWljb24tcGV0YWwiIHgxPSIwIiB5MT0iMSIgeDI9IjEiIHkyPSIwIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY5ZWNiIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZDllYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CgogIDxyZWN0IHg9IjYuNyIgeT0iOC4yIiB3aWR0aD0iMjIuNiIgaGVpZ2h0PSIxOS42IiByeD0iMy40IiBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhZ3MtaWNvbi1nbGFzcykiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPHBhdGggZD0iTTEzIDI1LjJjMC00LjkgNC04LjkgOC45LTguOSAwIDQuOS00IDguOS04LjkgOC45WiIgZmlsbD0idXJsKCNhZ3MtaWNvbi1wZXRhbCkiLz4KPC9zdmc+",
+      "icon": "https://raw.githubusercontent.com/splmm/dsh-background/main/screenshots/icon-512.png",
       "author": "sunpenglin",
       "metadata": {
         "category": "theme",
@@ -58,11 +58,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796286046,
+          "publishTimestamp": 1796286388,
           "source": {
             "type": "git",
             "url": "https://github.com/splmm/dsh-background",
-            "commit": "b4eef20790b81d37a517be75765c5aa66c5dea24"
+            "commit": "3e45fbf97fa063dd8decfaf6f61b3989c94f1f31"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
