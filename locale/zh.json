@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "二次元玻璃皮肤",
+    "description": "给页面铺一张壁纸，并把背景、侧栏、卡片、输入框、代码块换成半透明的有色玻璃，让图透出来、字依然清楚。自带一张柔焦默认壁纸；把自己的图放进 assets/wallpaper（png、jpg、webp、avif 或 svg 均可）再刷新页面就能换。只在深色主题下生效。",
+    "detail": "docs/DETAIL.md"
+  }
+}

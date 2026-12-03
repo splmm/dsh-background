@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Anime glass skin",
+    "description": "Paints a wallpaper behind a translucent interface: the page background, sidebar, cards, composer and code blocks all become tinted glass, so the picture shows through while text stays readable. Ships a soft default wallpaper; replace assets/wallpaper with your own image (png, jpg, webp, avif or svg) and refresh the page. Applies to the dark theme only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
