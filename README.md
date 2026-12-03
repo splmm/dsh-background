@@ -4,7 +4,9 @@
 
 Wallpaper background plus translucent frosted panels for the DeepSeek Harness Web UI. **Dark theme only.**
 
-![preview](icon.svg)
+<img src="screenshots/wallpaper-1280.jpg" alt="默认壁纸 / bundled wallpaper" width="100%">
+
+![界面效果 / the skin applied](screenshots/preview.png)
 
 ## 效果 / What it does
 
