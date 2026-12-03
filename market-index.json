@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Anime Glass Skin",
+    "zh": "二次元玻璃皮肤"
+  },
+  "description": {
+    "en": "Wallpaper background plus translucent frosted panels for the DeepSeek Harness Web UI.",
+    "zh": "给 DeepSeek Harness 的 Web 界面铺壁纸，并把面板换成半透明磨砂玻璃。"
+  },
+  "metadata": {
+    "categories": {
+      "theme": {
+        "title": {
+          "en": "Themes",
+          "zh": "主题"
+        }
+      }
+    },
+    "labels": {
+      "dark-theme-only": {
+        "title": {
+          "en": "Dark theme only",
+          "zh": "仅深色主题"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "anime-glass-skin",
+      "title": {
+        "en": "Anime Glass Skin",
+        "zh": "二次元玻璃皮肤"
+      },
+      "description": {
+        "en": "A wallpaper background with translucent frosted glass panels, cards, code blocks and composer. Dark theme only.",
+        "zh": "壁纸背景 + 半透明磨砂玻璃的侧栏、面板、卡片、代码块和输入框。仅深色主题生效。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWdzLWljb24tZ2xhc3MiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOGZiNmZmIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2M5YTRmZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWdzLWljb24tcGV0YWwiIHgxPSIwIiB5MT0iMSIgeDI9IjEiIHkyPSIwIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY5ZWNiIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZDllYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CgogIDxyZWN0IHg9IjYuNyIgeT0iOC4yIiB3aWR0aD0iMjIuNiIgaGVpZ2h0PSIxOS42IiByeD0iMy40IiBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0idXJsKCNhZ3MtaWNvbi1nbGFzcykiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPHBhdGggZD0iTTEzIDI1LjJjMC00LjkgNC04LjkgOC45LTguOSAwIDQuOS00IDguOS04LjkgOC45WiIgZmlsbD0idXJsKCNhZ3MtaWNvbi1wZXRhbCkiLz4KPC9zdmc+",
+      "author": "sunpenglin",
+      "metadata": {
+        "category": "theme",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "theme",
+          "wallpaper",
+          "glass",
+          "dark"
+        ],
+        "labels": [
+          "dark-theme-only"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796286046,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/splmm/dsh-background",
+            "commit": "b4eef20790b81d37a517be75765c5aa66c5dea24"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
